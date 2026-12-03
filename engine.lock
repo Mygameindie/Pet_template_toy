@@ -1,7 +1,7 @@
 {
   "canonical": true,
-  "version": "1.1.0",
-  "hash": "sha256:1e3d7e1401dc03d1b7b5dbd7a7038a7580ce00ad63a017adce5c41eacd3c7294",
+  "version": "1.1.1",
+  "hash": "sha256:e858b0be8bfddb705b5afda01425dc8aceaa2e4730f4892389b11637b230a241",
   "source": {
     "repo": "Mygameindie/Pet_template_toy"
   },
