@@ -142,6 +142,23 @@ single git commands as a header and to `gh` as `GH_TOKEN`; never in a URL, git
 config, a tested folder or a log. Without it every flow is a dry run. When you
 renew it, update the secret in all 5 repos and `token.expires` in the registry.
 
+## Known limitations: index.html is never synced
+
+`index.html` is per-game (protected), so a sync never edits it:
+
+- **A new engine file is not loaded by the games on its own.** If an engine
+  release ADDS a file that pages must load with a `<script>` / `<link>` tag,
+  add that tag by hand to `index.html` in every connected repo (templates and
+  games). Files that the engine loads itself need nothing. The health check
+  warns when a group master's `index.html` loads an engine file that a member
+  repo's `index.html` does not, and when an `index.html` loads an engine file
+  that does not exist.
+- **The `?v=` cache-bust tokens do not change.** The tokens on the engine
+  tags in `index.html` (e.g. `?v=20261104b`) stay the same after a release,
+  so a browser may keep an older cached engine file until its cache expires.
+  To force a refresh, change the token by hand in that game's `index.html`.
+  The health issue lists each repo's current tokens under Notes.
+
 ## Troubleshooting
 
 | Symptom | Look at |
