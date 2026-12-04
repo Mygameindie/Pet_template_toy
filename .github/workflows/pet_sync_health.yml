@@ -1,0 +1,84 @@
+# Pet sync health (flow F) — daily, Pet_template_toy only.
+#
+# tools/pet_sync_health.mjs checks every repo in pet-sync/registry.json
+# (engine version + hash vs its release and the newest release, pet count,
+# upstream workflow, failed runs), the open pet-sync PRs, pause flags, the
+# ENGINE_SYNC_TOKEN expiry date (registry token.expires; warns 14 days before)
+# and lists unregistered repos that look like pet games (never connected
+# automatically). It keeps ONE open issue "Pet sync health" up to date and
+# writes status.json + history.jsonl to the branch pet-sync-status (a push
+# made with the workflow token starts no other workflow).
+name: Pet sync health
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+    inputs:
+      write:
+        description: "Update the issue and the pet-sync-status branch"
+        type: boolean
+        default: true
+
+concurrency:
+  group: pet-sync-health
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  health:
+    if: github.repository == 'Mygameindie/Pet_template_toy'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write   # the pet-sync-status branch only
+      issues: write     # the "Pet sync health" issue
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # release tags
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check every connected repo
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PET_SYNC_PAUSED: ${{ vars.PET_SYNC_PAUSED }}
+        run: |
+          set +e
+          node tools/pet_sync_health.mjs --out "${RUNNER_TEMP}/health" > /dev/null
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Update the "Pet sync health" issue
+        if: github.event_name == 'schedule' || inputs.write
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: Pet sync health
+        run: |
+          body="${RUNNER_TEMP}/health/report.md"
+          num="$(gh issue list -R "${GITHUB_REPOSITORY}" --state open --search "in:title \"${TITLE}\"" --json number,title --jq "map(select(.title == \"${TITLE}\")) | .[0].number // empty")"
+          if [ -n "${num}" ]; then gh issue edit "${num}" -R "${GITHUB_REPOSITORY}" --body-file "${body}" >/dev/null && echo "updated issue #${num}"
+          else gh issue create -R "${GITHUB_REPOSITORY}" --title "${TITLE}" --body-file "${body}"; fi
+      - name: Write status to the pet-sync-status branch
+        if: github.event_name == 'schedule' || inputs.write
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          d="${RUNNER_TEMP}/status"; rm -rf "${d}"; mkdir -p "${d}"; cd "${d}"
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          b64="$(printf 'x-access-token:%s' "${GH_TOKEN}" | base64 | tr -d '\n')"
+          ga() { GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="http.https://github.com/.extraheader" GIT_CONFIG_VALUE_0="AUTHORIZATION: basic ${b64}" git "$@"; }
+          url="https://github.com/${GITHUB_REPOSITORY}.git"
+          if ga fetch -q --depth 1 "${url}" pet-sync-status 2>/dev/null; then git checkout -q -B pet-sync-status FETCH_HEAD
+          else git checkout -q --orphan pet-sync-status; printf '# pet-sync-status\n\nWritten by the Pet sync health workflow. status.json = latest check, history.jsonl = one line per check. Never merged.\n' > README.md; fi
+          cp "${RUNNER_TEMP}/health/status.json" status.json
+          cat "${RUNNER_TEMP}/health/history-line.json" >> history.jsonl
+          git add -A && git commit -q -m "Pet sync health $(date -u +%Y-%m-%dT%H:%MZ)"
+          ga push -q "${url}" HEAD:refs/heads/pet-sync-status
+      - name: Result
+        run: exit "${{ steps.check.outputs.code }}"

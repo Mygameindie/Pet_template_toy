@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "about": "Connected pet repos. Only these repos are synced. defaultBranch is informational: tools read the live default branch from the GitHub API. Runtime status lives on the pet-sync-status branch, not here. See docs/PET_SYNC.md.",
+  "owner": "Mygameindie",
+  "paused": false,
+  "token": { "secret": "ENGINE_SYNC_TOKEN", "expires": "2027-01-03", "warnDaysBefore": 14 },
+  "groups": {
+    "single": { "master": "Mygameindie/Pet_template_toy", "petCount": 1, "paused": false },
+    "dual": { "master": "Mygameindie/Pet_template_toy2", "petCount": 2, "paused": false }
+  },
+  "repos": [
+    {
+      "name": "Mygameindie/Pet_template_toy",
+      "url": "https://github.com/Mygameindie/Pet_template_toy",
+      "role": "canonical",
+      "group": "single",
+      "master": "Mygameindie/Pet_template_toy",
+      "petCount": 1,
+      "defaultBranch": "claude/practical-goldberg-yqwo05",
+      "sharedPaths": ["engine/**", "sync_engine.sh"],
+      "protectedPaths": ["L3"],
+      "uniqueFeatures": "1-pet template and canonical engine source; pet built from the gender switch in game_config.js",
+      "paused": false
+    },
+    {
+      "name": "Mygameindie/Seafairycookiepet",
+      "url": "https://github.com/Mygameindie/Seafairycookiepet",
+      "role": "game",
+      "group": "single",
+      "master": "Mygameindie/Pet_template_toy",
+      "petCount": 1,
+      "defaultBranch": "claude/practical-goldberg-yqwo05",
+      "sharedPaths": ["engine/**", "sync_engine.sh"],
+      "protectedPaths": ["L3"],
+      "uniqueFeatures": "1 pet; own art, outfits and presets; GitHub Pages is served from the default branch (a sync push goes live)",
+      "paused": false
+    },
+    {
+      "name": "Mygameindie/Pet_template_toy2",
+      "url": "https://github.com/Mygameindie/Pet_template_toy2",
+      "role": "template",
+      "group": "dual",
+      "master": "Mygameindie/Pet_template_toy2",
+      "petCount": 2,
+      "defaultBranch": "claude/sharp-thompson-f63g51",
+      "sharedPaths": ["engine/**", "sync_engine.sh"],
+      "protectedPaths": ["L3"],
+      "uniqueFeatures": "2-pet template; pins a release tag of the canonical engine (engine.lock)",
+      "paused": false
+    },
+    {
+      "name": "Mygameindie/Devilangelpet",
+      "url": "https://github.com/Mygameindie/Devilangelpet",
+      "role": "game",
+      "group": "dual",
+      "master": "Mygameindie/Pet_template_toy2",
+      "petCount": 2,
+      "defaultBranch": "claude/nice-bohr-yi6k8e",
+      "sharedPaths": ["engine/**", "sync_engine.sh"],
+      "protectedPaths": ["L3"],
+      "uniqueFeatures": "2 pets; poses from heads, tail art, chest parts hidden on pet 2; own toys and outfits",
+      "paused": false
+    },
+    {
+      "name": "Mygameindie/Temu",
+      "url": "https://github.com/Mygameindie/Temu",
+      "role": "game",
+      "group": "dual",
+      "master": "Mygameindie/Pet_template_toy2",
+      "petCount": 2,
+      "defaultBranch": "claude/sharp-thompson-f63g51",
+      "sharedPaths": ["engine/**", "sync_engine.sh"],
+      "protectedPaths": ["L3"],
+      "uniqueFeatures": "2 pets; chest parts hidden on pet 2; own outfits",
+      "paused": false
+    }
+  ]
+}
