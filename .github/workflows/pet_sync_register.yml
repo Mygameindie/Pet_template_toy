@@ -1,0 +1,53 @@
+# Register pet repo (flow G) — Pet_template_toy only, manual.
+#
+# Actions tab -> "Register pet repo" -> Run workflow, with the repo
+# (owner/name) and its group (single = 1 pet, dual = 2 pets). The workflow
+# checks the repo (current engine layout, a released engine version, pet count
+# = the group's) and opens PRs labelled pet-sync-review — nothing is connected
+# until a person merges them (merge them together):
+#   - Pet_template_toy: pet-sync/registry.json (+ sync_targets.txt for single)
+#   - the group master (dual: Pet_template_toy2): sync_targets.txt
+#   - the new repo: .github/workflows/pet_sync_upstream.yml
+# ENGINE_SYNC_TOKEN must first be given access to the new repo (and the secret
+# added there) by a person. "Dry run" (default) only checks and reports.
+name: Register pet repo
+
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: "Repo to connect (owner/name)"
+        required: true
+      group:
+        description: "Group"
+        type: choice
+        options: [single, dual]
+        required: true
+      dry_run:
+        description: "Dry run: check only, open no PRs"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  register:
+    if: github.repository == 'Mygameindie/Pet_template_toy'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # release tags
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check and open the registration PRs
+        env:
+          SYNC_TOKEN: ${{ inputs.dry_run == false && secrets.ENGINE_SYNC_TOKEN || '' }}
+          DRY_RUN: ${{ inputs.dry_run == false && '0' || '1' }}
+          REPO: ${{ inputs.repo }}
+          GROUP: ${{ inputs.group }}
+        run: bash tools/pet_sync_register.sh "${REPO}" "${GROUP}"

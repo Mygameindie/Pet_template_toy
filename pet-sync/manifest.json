@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "about": "Pet sync layers. L1 goes to every connected repo, L2 to every repo of one group, L3 is never written by a sync. A path that is in no list is protected (L3). Read by tools/petsync.mjs; see docs/PET_SYNC.md.",
+  "versionFile": "engine/VERSION",
+  "L1": {
+    "hub": "Mygameindie/Pet_template_toy",
+    "paths": ["engine/**", "sync_engine.sh"]
+  },
+  "L2": {
+    "single": { "hub": "Mygameindie/Pet_template_toy", "paths": [] },
+    "dual": { "hub": "Mygameindie/Pet_template_toy2", "paths": [] }
+  },
+  "downstreamOnly": {
+    "about": "Written by a downstream release (existing sync_engine.sh behaviour) but never sent upstream.",
+    "paths": ["README.md"]
+  },
+  "templateMetadata": {
+    "about": "Files a sync may change in a TEMPLATE repo (pin / lock of the engine).",
+    "paths": ["engine.lock"]
+  },
+  "L3": {
+    "paths": [
+      "images/**", "**/*.mp3", "**/*.ogg", "**/*.wav", "**/*.m4a", "**/*.aac", "**/*.flac",
+      "game_config.js", "outfit_config.js", "outfit_presets.js",
+      "feed_items.json", "garden_items.json", "toys.json", "index.html",
+      "clothing_template/**", "sprite_template/**", "engine-source.json",
+      "CNAME", ".env", ".env*", "**/.env*"
+    ]
+  }
+}
