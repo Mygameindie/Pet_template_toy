@@ -1,0 +1,210 @@
+{
+  "checkedAt": "2026-12-05T15:45:34.922Z",
+  "newest": "1.1.4",
+  "headline": "✅ healthy",
+  "errors": 0,
+  "warnings": 0,
+  "repos": [
+    {
+      "repo": "Mygameindie/Pet_template_toy",
+      "group": "single",
+      "petCountExpected": 1,
+      "paused": false,
+      "defaultBranch": "claude/practical-goldberg-yqwo05",
+      "head": "190fe66",
+      "lastCommit": "2026-12-04T18:23:16+07:00 Merge pull request #11 from Mygameindie/pet-sync/index-html-limits",
+      "lastCommitIsSync": false,
+      "version": "1.1.4",
+      "hash": "sha256:a5bc84ef3f75f1b6c49b4cdfee971bcacaccbf8413b99c5bda0840410631b4ed",
+      "engine": "✅ newest release",
+      "engineRefs": [
+        "engine/pet_style.css",
+        "engine/scroll.css",
+        "engine/hd_canvas.js",
+        "engine/asset_path_fix.js",
+        "engine/pet_art.js",
+        "engine/mode_manger.js",
+        "engine/outfit_system_single_sprite.js",
+        "engine/outfit_presets_ui.js",
+        "engine/ragdoll_config.js",
+        "engine/ragdoll.js",
+        "engine/pet_stats.js",
+        "engine/pet_modes.js",
+        "engine/canvas_fix.js",
+        "engine/ui_cleanup.js",
+        "engine/pet_toys.js"
+      ],
+      "cacheTokens": [
+        "20261104b",
+        "engine-1.1.2"
+      ],
+      "petCount": 1,
+      "upstreamWorkflow": "✅",
+      "failedRuns": []
+    },
+    {
+      "repo": "Mygameindie/Seafairycookiepet",
+      "group": "single",
+      "petCountExpected": 1,
+      "paused": false,
+      "defaultBranch": "claude/practical-goldberg-yqwo05",
+      "head": "a0bd6d5",
+      "lastCommit": "2026-12-04T11:12:14Z Engine 1.1.4 from Mygameindie/Pet_template_toy@8e9f997",
+      "lastCommitIsSync": true,
+      "version": "1.1.4",
+      "hash": "sha256:a5bc84ef3f75f1b6c49b4cdfee971bcacaccbf8413b99c5bda0840410631b4ed",
+      "engine": "✅ newest release",
+      "engineRefs": [
+        "engine/pet_style.css",
+        "engine/scroll.css",
+        "engine/hd_canvas.js",
+        "engine/asset_path_fix.js",
+        "engine/pet_art.js",
+        "engine/mode_manger.js",
+        "engine/outfit_system_single_sprite.js",
+        "engine/outfit_presets_ui.js",
+        "engine/ragdoll_config.js",
+        "engine/ragdoll.js",
+        "engine/pet_stats.js",
+        "engine/pet_modes.js",
+        "engine/canvas_fix.js",
+        "engine/ui_cleanup.js",
+        "engine/pet_toys.js"
+      ],
+      "cacheTokens": [
+        "20261104b",
+        "20261203sleevesrestored"
+      ],
+      "petCount": 1,
+      "upstreamWorkflow": "✅",
+      "failedRuns": []
+    },
+    {
+      "repo": "Mygameindie/Pet_template_toy2",
+      "group": "dual",
+      "petCountExpected": 2,
+      "paused": false,
+      "defaultBranch": "claude/sharp-thompson-f63g51",
+      "head": "bb2f4dc",
+      "lastCommit": "2026-12-04T18:23:21+07:00 Merge pull request #11 from Mygameindie/pet-sync/index-html-limits",
+      "lastCommitIsSync": false,
+      "version": "1.1.4",
+      "hash": "sha256:a5bc84ef3f75f1b6c49b4cdfee971bcacaccbf8413b99c5bda0840410631b4ed",
+      "engine": "✅ newest release",
+      "engineRefs": [
+        "engine/pet_style.css",
+        "engine/scroll.css",
+        "engine/hd_canvas.js",
+        "engine/asset_path_fix.js",
+        "engine/pet_art.js",
+        "engine/mode_manger.js",
+        "engine/outfit_system_single_sprite.js",
+        "engine/outfit_presets_ui.js",
+        "engine/ragdoll_config.js",
+        "engine/ragdoll.js",
+        "engine/pet_stats.js",
+        "engine/pet_modes.js",
+        "engine/canvas_fix.js",
+        "engine/ui_cleanup.js",
+        "engine/pet_toys.js"
+      ],
+      "cacheTokens": [
+        "20261104b",
+        "engine-1.1.2"
+      ],
+      "petCount": 2,
+      "upstreamWorkflow": "✅",
+      "failedRuns": []
+    },
+    {
+      "repo": "Mygameindie/Devilangelpet",
+      "group": "dual",
+      "petCountExpected": 2,
+      "paused": false,
+      "defaultBranch": "claude/nice-bohr-yi6k8e",
+      "head": "cfe6f57",
+      "lastCommit": "2026-12-04T11:15:12Z Engine 1.1.4 from Mygameindie/Pet_template_toy2@6410177",
+      "lastCommitIsSync": true,
+      "version": "1.1.4",
+      "hash": "sha256:a5bc84ef3f75f1b6c49b4cdfee971bcacaccbf8413b99c5bda0840410631b4ed",
+      "engine": "✅ newest release",
+      "engineRefs": [
+        "engine/pet_style.css",
+        "engine/scroll.css",
+        "engine/hd_canvas.js",
+        "engine/asset_path_fix.js",
+        "engine/pet_art.js",
+        "engine/mode_manger.js",
+        "engine/outfit_system_single_sprite.js",
+        "engine/outfit_presets_ui.js",
+        "engine/ragdoll_config.js",
+        "engine/ragdoll.js",
+        "engine/pet_stats.js",
+        "engine/pet_modes.js",
+        "engine/canvas_fix.js",
+        "engine/ui_cleanup.js",
+        "engine/pet_toys.js"
+      ],
+      "cacheTokens": [
+        "20261104b",
+        "20261203sleevesrestored"
+      ],
+      "petCount": 2,
+      "upstreamWorkflow": "✅",
+      "failedRuns": []
+    },
+    {
+      "repo": "Mygameindie/Temu",
+      "group": "dual",
+      "petCountExpected": 2,
+      "paused": false,
+      "defaultBranch": "claude/sharp-thompson-f63g51",
+      "head": "3876001",
+      "lastCommit": "2026-12-04T11:15:21Z Engine 1.1.4 from Mygameindie/Pet_template_toy2@6410177",
+      "lastCommitIsSync": true,
+      "version": "1.1.4",
+      "hash": "sha256:a5bc84ef3f75f1b6c49b4cdfee971bcacaccbf8413b99c5bda0840410631b4ed",
+      "engine": "✅ newest release",
+      "engineRefs": [
+        "engine/pet_style.css",
+        "engine/scroll.css",
+        "engine/hd_canvas.js",
+        "engine/asset_path_fix.js",
+        "engine/pet_art.js",
+        "engine/mode_manger.js",
+        "engine/outfit_system_single_sprite.js",
+        "engine/outfit_presets_ui.js",
+        "engine/ragdoll_config.js",
+        "engine/ragdoll.js",
+        "engine/pet_stats.js",
+        "engine/pet_modes.js",
+        "engine/canvas_fix.js",
+        "engine/ui_cleanup.js",
+        "engine/pet_toys.js"
+      ],
+      "cacheTokens": [
+        "20261106a",
+        "20261203sleevesrestored"
+      ],
+      "petCount": 2,
+      "upstreamWorkflow": "✅",
+      "failedRuns": []
+    }
+  ],
+  "prs": [],
+  "candidates": [
+    "Mygameindie/Hana-earth"
+  ],
+  "problems": [
+    {
+      "level": "info",
+      "repo": "all",
+      "text": "ENGINE_SYNC_TOKEN expires on 2027-01-03 (in 28 days)."
+    },
+    {
+      "level": "info",
+      "repo": "all",
+      "text": "index.html ?v= cache-bust tokens of engine files are not changed by a sync (browsers may keep an older engine cached until they change): Pet_template_toy: 20261104b, engine-1.1.2; Seafairycookiepet: 20261104b, 20261203sleevesrestored; Pet_template_toy2: 20261104b, engine-1.1.2; Devilangelpet: 20261104b, 20261203sleevesrestored; Temu: 20261106a, 20261203sleevesrestored"
+    }
+  ]
+}
