@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T15:45:34.922Z",
+  "checkedAt": "2026-12-06T15:46:02.406Z",
   "newest": "1.1.4",
   "headline": "✅ healthy",
   "errors": 0,
@@ -199,7 +199,7 @@
     {
       "level": "info",
       "repo": "all",
-      "text": "ENGINE_SYNC_TOKEN expires on 2027-01-03 (in 28 days)."
+      "text": "ENGINE_SYNC_TOKEN expires on 2027-01-03 (in 27 days)."
     },
     {
       "level": "info",
