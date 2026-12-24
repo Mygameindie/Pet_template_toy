@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-23T13:58:49.558Z",
-  "newest": "1.1.5",
+  "checkedAt": "2026-12-24T14:01:44.807Z",
+  "newest": "1.1.6",
   "headline": "⚠️ ok with 1 warning(s)",
   "errors": 0,
   "warnings": 1,
@@ -11,11 +11,11 @@
       "petCountExpected": 1,
       "paused": false,
       "defaultBranch": "claude/practical-goldberg-yqwo05",
-      "head": "8daadbb",
-      "lastCommit": "2026-12-17T10:02:41+07:00 Keep ragdoll drags with the first touch and show gentle tap feedback",
+      "head": "642c1fb",
+      "lastCommit": "2026-12-24T16:39:39+07:00 Refresh wardrobe script cache for full-art thumbnail update",
       "lastCommitIsSync": false,
-      "version": "1.1.5",
-      "hash": "sha256:ba7e25f8accc8f2535c7b65fee5d5e204f06d1af2f1327a74e7c36bb1069b48c",
+      "version": "1.1.6",
+      "hash": "sha256:5cbdba93597703bd4e6cf8bf0f59f064916b3464add3f39eaae4c7839955d4b3",
       "engine": "✅ newest release",
       "engineRefs": [
         "engine/pet_style.css",
@@ -36,6 +36,7 @@
       ],
       "cacheTokens": [
         "20261104b",
+        "20261224-wardrobe",
         "engine-1.1.2"
       ],
       "petCount": 1,
@@ -48,11 +49,11 @@
       "petCountExpected": 1,
       "paused": false,
       "defaultBranch": "claude/practical-goldberg-yqwo05",
-      "head": "ab472fb",
-      "lastCommit": "2026-12-15T11:25:06Z Engine 1.1.5 from Mygameindie/Pet_template_toy@fe64a27",
-      "lastCommitIsSync": true,
-      "version": "1.1.5",
-      "hash": "sha256:ba7e25f8accc8f2535c7b65fee5d5e204f06d1af2f1327a74e7c36bb1069b48c",
+      "head": "a1239fc",
+      "lastCommit": "2026-12-24T16:39:44+07:00 Refresh wardrobe script cache for full-art thumbnail update",
+      "lastCommitIsSync": false,
+      "version": "1.1.6",
+      "hash": "sha256:5cbdba93597703bd4e6cf8bf0f59f064916b3464add3f39eaae4c7839955d4b3",
       "engine": "✅ newest release",
       "engineRefs": [
         "engine/pet_style.css",
@@ -73,6 +74,7 @@
       ],
       "cacheTokens": [
         "20261104b",
+        "20261224-wardrobe",
         "20261203sleevesrestored"
       ],
       "petCount": 1,
@@ -85,11 +87,11 @@
       "petCountExpected": 2,
       "paused": false,
       "defaultBranch": "claude/sharp-thompson-f63g51",
-      "head": "3e76805",
-      "lastCommit": "2026-12-17T10:02:42+07:00 Keep ragdoll drags with the first touch and show gentle tap feedback",
+      "head": "f8c61cd",
+      "lastCommit": "2026-12-24T16:39:30+07:00 Refresh wardrobe script cache for full-art thumbnail update",
       "lastCommitIsSync": false,
-      "version": "1.1.5",
-      "hash": "sha256:ba7e25f8accc8f2535c7b65fee5d5e204f06d1af2f1327a74e7c36bb1069b48c",
+      "version": "1.1.6",
+      "hash": "sha256:5cbdba93597703bd4e6cf8bf0f59f064916b3464add3f39eaae4c7839955d4b3",
       "engine": "✅ newest release",
       "engineRefs": [
         "engine/pet_style.css",
@@ -110,6 +112,7 @@
       ],
       "cacheTokens": [
         "20261104b",
+        "20261224-wardrobe",
         "engine-1.1.2"
       ],
       "petCount": 2,
@@ -122,11 +125,11 @@
       "petCountExpected": 2,
       "paused": false,
       "defaultBranch": "claude/nice-bohr-yi6k8e",
-      "head": "1aebb7e",
-      "lastCommit": "2026-12-15T11:28:36Z Engine 1.1.5 from Mygameindie/Pet_template_toy2@86445ed",
-      "lastCommitIsSync": true,
-      "version": "1.1.5",
-      "hash": "sha256:ba7e25f8accc8f2535c7b65fee5d5e204f06d1af2f1327a74e7c36bb1069b48c",
+      "head": "40a1739",
+      "lastCommit": "2026-12-24T16:47:01+07:00 Add full Dress 1 wardrobe preview for Devilangelpet",
+      "lastCommitIsSync": false,
+      "version": "1.1.6",
+      "hash": "sha256:5cbdba93597703bd4e6cf8bf0f59f064916b3464add3f39eaae4c7839955d4b3",
       "engine": "✅ newest release",
       "engineRefs": [
         "engine/pet_style.css",
@@ -147,6 +150,7 @@
       ],
       "cacheTokens": [
         "20261104b",
+        "20261224-wardrobe",
         "20261203sleevesrestored"
       ],
       "petCount": 2,
@@ -159,11 +163,11 @@
       "petCountExpected": 2,
       "paused": false,
       "defaultBranch": "claude/sharp-thompson-f63g51",
-      "head": "8983d40",
-      "lastCommit": "2026-12-15T11:28:20Z Engine 1.1.5 from Mygameindie/Pet_template_toy2@86445ed",
-      "lastCommitIsSync": true,
-      "version": "1.1.5",
-      "hash": "sha256:ba7e25f8accc8f2535c7b65fee5d5e204f06d1af2f1327a74e7c36bb1069b48c",
+      "head": "20964d3",
+      "lastCommit": "2026-12-24T16:39:47+07:00 Refresh wardrobe script cache for full-art thumbnail update",
+      "lastCommitIsSync": false,
+      "version": "1.1.6",
+      "hash": "sha256:5cbdba93597703bd4e6cf8bf0f59f064916b3464add3f39eaae4c7839955d4b3",
       "engine": "✅ newest release",
       "engineRefs": [
         "engine/pet_style.css",
@@ -184,6 +188,7 @@
       ],
       "cacheTokens": [
         "20261106a",
+        "20261224-wardrobe",
         "20261203sleevesrestored"
       ],
       "petCount": 2,
@@ -193,18 +198,19 @@
   ],
   "prs": [],
   "candidates": [
-    "Mygameindie/Hana-earth"
+    "Mygameindie/Hana-earth",
+    "Mygameindie/Princess-knight"
   ],
   "problems": [
     {
       "level": "warning",
       "repo": "all",
-      "text": "ENGINE_SYNC_TOKEN expires on 2027-01-03 (in 10 day(s)). Renew it and update the secret in all connected repos, then token.expires in pet-sync/registry.json."
+      "text": "ENGINE_SYNC_TOKEN expires on 2027-01-03 (in 9 day(s)). Renew it and update the secret in all connected repos, then token.expires in pet-sync/registry.json."
     },
     {
       "level": "info",
       "repo": "all",
-      "text": "index.html ?v= cache-bust tokens of engine files are not changed by a sync (browsers may keep an older engine cached until they change): Pet_template_toy: 20261104b, engine-1.1.2; Seafairycookiepet: 20261104b, 20261203sleevesrestored; Pet_template_toy2: 20261104b, engine-1.1.2; Devilangelpet: 20261104b, 20261203sleevesrestored; Temu: 20261106a, 20261203sleevesrestored"
+      "text": "index.html ?v= cache-bust tokens of engine files are not changed by a sync (browsers may keep an older engine cached until they change): Pet_template_toy: 20261104b, 20261224-wardrobe, engine-1.1.2; Seafairycookiepet: 20261104b, 20261224-wardrobe, 20261203sleevesrestored; Pet_template_toy2: 20261104b, 20261224-wardrobe, engine-1.1.2; Devilangelpet: 20261104b, 20261224-wardrobe, 20261203sleevesrestored; Temu: 20261106a, 20261224-wardrobe, 20261203sleevesrestored"
     }
   ]
 }
