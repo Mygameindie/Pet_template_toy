@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T14:01:44.807Z",
+  "checkedAt": "2026-12-25T13:58:55.200Z",
   "newest": "1.1.6",
   "headline": "⚠️ ok with 1 warning(s)",
   "errors": 0,
@@ -205,7 +205,7 @@
     {
       "level": "warning",
       "repo": "all",
-      "text": "ENGINE_SYNC_TOKEN expires on 2027-01-03 (in 9 day(s)). Renew it and update the secret in all connected repos, then token.expires in pet-sync/registry.json."
+      "text": "ENGINE_SYNC_TOKEN expires on 2027-01-03 (in 8 day(s)). Renew it and update the secret in all connected repos, then token.expires in pet-sync/registry.json."
     },
     {
       "level": "info",
