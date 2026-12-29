@@ -91,7 +91,16 @@ mapfile -t SPECS < <($PETSYNC upstream-paths --repo "$ORIGIN" --layer "$LAYER")
 if [ "$LAYER" = "L2" ] && [ "${HUB,,}" = "${ORIGIN,,}" ]; then done_ok "nothing-to-do" "origin is the L2 hub; the downstream release carries its L2 files"; fi
 
 # --- hub + origin commits in one repository ----------------------------------------
+# Resolve the hub branch via Git first, then via the GitHub API if HEAD
+# is not advertised as a symbolic ref. Preserve custom HUB_URL behaviour.
 HUB_BRANCH="$(git_auth ls-remote --symref "$HUB_URL" HEAD 2>/dev/null | sed -n 's#^ref: refs/heads/\(.*\)\tHEAD$#\1#p')"
+if [ -z "$HUB_BRANCH" ] && [ "$HUB_URL" = "https://github.com/$HUB.git" ]; then
+  HUB_BRANCH="$(curl --fail --silent --show-error --max-time 15 \
+    -H "Accept: application/vnd.github+json" \
+    "https://api.github.com/repos/$HUB" \
+    | node -e 'let s="";process.stdin.on("data",x=>s+=x);process.stdin.on("end",()=>{try{process.stdout.write(JSON.parse(s).default_branch||"")}catch{}})' \
+    || true)"
+fi
 [ -n "$HUB_BRANCH" ] || fail "cannot read the default branch of $HUB"
 rm -rf "$HUBDIR"
 git_auth clone --quiet --branch "$HUB_BRANCH" "$HUB_URL" "$HUBDIR" 2>"$WORK/clone.err" || { cat "$WORK/clone.err"; fail "cannot clone $HUB"; }
