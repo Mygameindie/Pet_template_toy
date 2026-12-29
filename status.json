@@ -1,0 +1,216 @@
+{
+  "checkedAt": "2026-12-29T15:10:58.171Z",
+  "newest": "1.1.6",
+  "headline": "⚠️ ok with 1 warning(s)",
+  "errors": 0,
+  "warnings": 1,
+  "repos": [
+    {
+      "repo": "Mygameindie/Pet_template_toy",
+      "group": "single",
+      "petCountExpected": 1,
+      "paused": false,
+      "defaultBranch": "claude/practical-goldberg-yqwo05",
+      "head": "f54d4d5",
+      "lastCommit": "2026-12-29T15:57:55+07:00 Fix upstream sync default-branch lookup with GitHub API fallback",
+      "lastCommitIsSync": false,
+      "version": "1.1.6",
+      "hash": "sha256:5cbdba93597703bd4e6cf8bf0f59f064916b3464add3f39eaae4c7839955d4b3",
+      "engine": "✅ newest release",
+      "engineRefs": [
+        "engine/pet_style.css",
+        "engine/scroll.css",
+        "engine/hd_canvas.js",
+        "engine/asset_path_fix.js",
+        "engine/pet_art.js",
+        "engine/mode_manger.js",
+        "engine/outfit_system_single_sprite.js",
+        "engine/outfit_presets_ui.js",
+        "engine/ragdoll_config.js",
+        "engine/ragdoll.js",
+        "engine/pet_stats.js",
+        "engine/pet_modes.js",
+        "engine/canvas_fix.js",
+        "engine/ui_cleanup.js",
+        "engine/pet_toys.js"
+      ],
+      "cacheTokens": [
+        "20261104b",
+        "20261224-wardrobe",
+        "engine-1.1.2"
+      ],
+      "petCount": 1,
+      "upstreamWorkflow": "✅",
+      "failedRuns": []
+    },
+    {
+      "repo": "Mygameindie/Seafairycookiepet",
+      "group": "single",
+      "petCountExpected": 1,
+      "paused": false,
+      "defaultBranch": "claude/practical-goldberg-yqwo05",
+      "head": "a1239fc",
+      "lastCommit": "2026-12-24T16:39:44+07:00 Refresh wardrobe script cache for full-art thumbnail update",
+      "lastCommitIsSync": false,
+      "version": "1.1.6",
+      "hash": "sha256:5cbdba93597703bd4e6cf8bf0f59f064916b3464add3f39eaae4c7839955d4b3",
+      "engine": "✅ newest release",
+      "engineRefs": [
+        "engine/pet_style.css",
+        "engine/scroll.css",
+        "engine/hd_canvas.js",
+        "engine/asset_path_fix.js",
+        "engine/pet_art.js",
+        "engine/mode_manger.js",
+        "engine/outfit_system_single_sprite.js",
+        "engine/outfit_presets_ui.js",
+        "engine/ragdoll_config.js",
+        "engine/ragdoll.js",
+        "engine/pet_stats.js",
+        "engine/pet_modes.js",
+        "engine/canvas_fix.js",
+        "engine/ui_cleanup.js",
+        "engine/pet_toys.js"
+      ],
+      "cacheTokens": [
+        "20261104b",
+        "20261224-wardrobe",
+        "20261203sleevesrestored"
+      ],
+      "petCount": 1,
+      "upstreamWorkflow": "✅",
+      "failedRuns": []
+    },
+    {
+      "repo": "Mygameindie/Pet_template_toy2",
+      "group": "dual",
+      "petCountExpected": 2,
+      "paused": false,
+      "defaultBranch": "claude/sharp-thompson-f63g51",
+      "head": "f8c61cd",
+      "lastCommit": "2026-12-24T16:39:30+07:00 Refresh wardrobe script cache for full-art thumbnail update",
+      "lastCommitIsSync": false,
+      "version": "1.1.6",
+      "hash": "sha256:5cbdba93597703bd4e6cf8bf0f59f064916b3464add3f39eaae4c7839955d4b3",
+      "engine": "✅ newest release",
+      "engineRefs": [
+        "engine/pet_style.css",
+        "engine/scroll.css",
+        "engine/hd_canvas.js",
+        "engine/asset_path_fix.js",
+        "engine/pet_art.js",
+        "engine/mode_manger.js",
+        "engine/outfit_system_single_sprite.js",
+        "engine/outfit_presets_ui.js",
+        "engine/ragdoll_config.js",
+        "engine/ragdoll.js",
+        "engine/pet_stats.js",
+        "engine/pet_modes.js",
+        "engine/canvas_fix.js",
+        "engine/ui_cleanup.js",
+        "engine/pet_toys.js"
+      ],
+      "cacheTokens": [
+        "20261104b",
+        "20261224-wardrobe",
+        "engine-1.1.2"
+      ],
+      "petCount": 2,
+      "upstreamWorkflow": "✅",
+      "failedRuns": []
+    },
+    {
+      "repo": "Mygameindie/Devilangelpet",
+      "group": "dual",
+      "petCountExpected": 2,
+      "paused": false,
+      "defaultBranch": "claude/nice-bohr-yi6k8e",
+      "head": "81fca11",
+      "lastCommit": "2026-12-29T15:59:59+07:00 Auto-Sync by Working Copy",
+      "lastCommitIsSync": false,
+      "version": "1.1.6",
+      "hash": "sha256:5cbdba93597703bd4e6cf8bf0f59f064916b3464add3f39eaae4c7839955d4b3",
+      "engine": "✅ newest release",
+      "engineRefs": [
+        "engine/pet_style.css",
+        "engine/scroll.css",
+        "engine/hd_canvas.js",
+        "engine/asset_path_fix.js",
+        "engine/pet_art.js",
+        "engine/mode_manger.js",
+        "engine/outfit_system_single_sprite.js",
+        "engine/outfit_presets_ui.js",
+        "engine/ragdoll_config.js",
+        "engine/ragdoll.js",
+        "engine/pet_stats.js",
+        "engine/pet_modes.js",
+        "engine/canvas_fix.js",
+        "engine/ui_cleanup.js",
+        "engine/pet_toys.js"
+      ],
+      "cacheTokens": [
+        "20261104b",
+        "20261224-wardrobe",
+        "20261203sleevesrestored"
+      ],
+      "petCount": 2,
+      "upstreamWorkflow": "✅",
+      "failedRuns": []
+    },
+    {
+      "repo": "Mygameindie/Temu",
+      "group": "dual",
+      "petCountExpected": 2,
+      "paused": false,
+      "defaultBranch": "claude/sharp-thompson-f63g51",
+      "head": "20964d3",
+      "lastCommit": "2026-12-24T16:39:47+07:00 Refresh wardrobe script cache for full-art thumbnail update",
+      "lastCommitIsSync": false,
+      "version": "1.1.6",
+      "hash": "sha256:5cbdba93597703bd4e6cf8bf0f59f064916b3464add3f39eaae4c7839955d4b3",
+      "engine": "✅ newest release",
+      "engineRefs": [
+        "engine/pet_style.css",
+        "engine/scroll.css",
+        "engine/hd_canvas.js",
+        "engine/asset_path_fix.js",
+        "engine/pet_art.js",
+        "engine/mode_manger.js",
+        "engine/outfit_system_single_sprite.js",
+        "engine/outfit_presets_ui.js",
+        "engine/ragdoll_config.js",
+        "engine/ragdoll.js",
+        "engine/pet_stats.js",
+        "engine/pet_modes.js",
+        "engine/canvas_fix.js",
+        "engine/ui_cleanup.js",
+        "engine/pet_toys.js"
+      ],
+      "cacheTokens": [
+        "20261106a",
+        "20261224-wardrobe",
+        "20261203sleevesrestored"
+      ],
+      "petCount": 2,
+      "upstreamWorkflow": "✅",
+      "failedRuns": []
+    }
+  ],
+  "prs": [],
+  "candidates": [
+    "Mygameindie/Hana-earth",
+    "Mygameindie/Princess-knight"
+  ],
+  "problems": [
+    {
+      "level": "warning",
+      "repo": "all",
+      "text": "ENGINE_SYNC_TOKEN expires on 2027-01-03 (in 4 day(s)). Renew it and update the secret in all connected repos, then token.expires in pet-sync/registry.json."
+    },
+    {
+      "level": "info",
+      "repo": "all",
+      "text": "index.html ?v= cache-bust tokens of engine files are not changed by a sync (browsers may keep an older engine cached until they change): Pet_template_toy: 20261104b, 20261224-wardrobe, engine-1.1.2; Seafairycookiepet: 20261104b, 20261224-wardrobe, 20261203sleevesrestored; Pet_template_toy2: 20261104b, 20261224-wardrobe, engine-1.1.2; Devilangelpet: 20261104b, 20261224-wardrobe, 20261203sleevesrestored; Temu: 20261106a, 20261224-wardrobe, 20261203sleevesrestored"
+    }
+  ]
+}
