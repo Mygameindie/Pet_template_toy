@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T14:29:29.182Z",
+  "checkedAt": "2026-12-31T14:41:55.624Z",
   "newest": "1.1.6",
   "headline": "⚠️ ok with 1 warning(s)",
   "errors": 0,
@@ -199,13 +199,14 @@
   "prs": [],
   "candidates": [
     "Mygameindie/Hana-earth",
+    "Mygameindie/Pet_template_toy4",
     "Mygameindie/Princess-knight"
   ],
   "problems": [
     {
       "level": "warning",
       "repo": "all",
-      "text": "ENGINE_SYNC_TOKEN expires on 2027-01-03 (in 3 day(s)). Renew it and update the secret in all connected repos, then token.expires in pet-sync/registry.json."
+      "text": "ENGINE_SYNC_TOKEN expires on 2027-01-03 (in 2 day(s)). Renew it and update the secret in all connected repos, then token.expires in pet-sync/registry.json."
     },
     {
       "level": "info",
